@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificar Senhas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <script src="javaJscript.js" defer></script>
+</head>
+<body class="corpo">
+    <main class="container">
+        <h1 class="container__titulo"> Verificador de Senhas</h1>
+        <section class="apresentacao">
+        <div class="campo"> 
+            <label for="usuario-login" class="campo__descricao">Coloque seu Usuário:</label>
+            <input id="usuario-login" type="text" class="campo__usuario" placeholder="Username">
+        </div>
+        <div class="campo">
+            <label for="senha-login" class="campo__descricao ">Coloque sua senha:</label>
+            
+            <input id="senha-login" type="password" class="campo__usuario campo__senha" placeholder="Password" >
+        </div>
+        <div class="verificar">
+            <button type="button" onclick="verificaSenha()" class="botao__verificar">Verificar</button>
+        </div>
+            <ul class="container__senha">
+                <li id="primeira-regra" class="senha__regra">A senha deve ter pelo menos 8 caracteres</li>
+                <li id= "segunda-regra"class="senha__regra">A senha deve conter pelo menos um caractere especial!</li>
+            </ul>
+        </section>
+        
+
+
+    </main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+@import url(estilos.css);
+    
+
+
+.corpo{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--verde-claro);
+}
+.container{
+    height: 35vw;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 36px;
+    
+}
+.container__titulo{
+    font-size: 35px;
+    font-family: var(--fonte-principal);
+    margin: 1em 0em 0.3em 0 ;
+}
+.apresentacao{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 3em;
+    justify-content: center;
+}
+.campo{
+    display: flex;
+    flex-direction: column;
+    margin-left: 1em;
+    margin-bottom: 1em;
+}
+.campo__descricao{
+    font-size: 20px;
+    font-family: var(--fonte-principal);
+    font-weight: 300;
+    margin-bottom: 1em;
+}
+.campo__usuario{
+    border: none;
+    border: 2px solid transparent;
+    background-image: url(iconnes/person.svg) ;
+    background-repeat: no-repeat;
+    padding-left: 20px;
+    
+}
+.campo__usuario::placeholder{
+    font-size: 15px;
+    margin-left: 0px;
+    
+}
+.campo__senha{
+    background-image: url(iconnes/lock.svg);
+    background-repeat: no-repeat;
+}
+.campo__usuario:hover{
+    border-bottom: 2px solid black;
+}
+.verificar{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.botao__verificar{
+    background-color: var(--verde-claro);
+    border-radius: 8px;
+    padding: 0em 1em;
+    font-size: 15px;
+    font-family: var(--fonte-principal);
+    margin-top: 1em;
+    cursor: pointer;
+    font-weight: 1000;
+}
+.botao__verificar:hover{
+    box-shadow: 2px 2px 2px black;
+}
+
+.campo__usuario:focus {
+  outline: none;
+
+  
+}
+.container__senha{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
